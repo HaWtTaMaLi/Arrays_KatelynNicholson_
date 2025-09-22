@@ -1,0 +1,7 @@
+C:\Katelyn's UnityProjects\Arrays_KatelynNicholson\Arrays_KatelynNicholson\bin\Release\Arrays_KatelynNicholson.exe.config
+C:\Katelyn's UnityProjects\Arrays_KatelynNicholson\Arrays_KatelynNicholson\bin\Release\Arrays_KatelynNicholson.exe
+C:\Katelyn's UnityProjects\Arrays_KatelynNicholson\Arrays_KatelynNicholson\bin\Release\Arrays_KatelynNicholson.pdb
+C:\Katelyn's UnityProjects\Arrays_KatelynNicholson\Arrays_KatelynNicholson\obj\Release\Arrays_KatelynNicholson.csproj.AssemblyReference.cache
+C:\Katelyn's UnityProjects\Arrays_KatelynNicholson\Arrays_KatelynNicholson\obj\Release\Arrays_KatelynNicholson.csproj.CoreCompileInputs.cache
+C:\Katelyn's UnityProjects\Arrays_KatelynNicholson\Arrays_KatelynNicholson\obj\Release\Arrays_KatelynNicholson.exe
+C:\Katelyn's UnityProjects\Arrays_KatelynNicholson\Arrays_KatelynNicholson\obj\Release\Arrays_KatelynNicholson.pdb
